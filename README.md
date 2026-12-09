@@ -72,7 +72,7 @@ Jupiter is the liquidity infrastructure powering the majority of DeFi on Solana.
 
 Everything profiled for Jupiter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jupiter-ag/](https://apis.io/providers/jupiter-ag/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (41)
 
 - [Jupiter Swap API](https://apis.io/apis/jupiter-ag/swap-api/) — Returns the best swap route across Solana DEX liquidity and produces a versioned transaction ready to sign and send. Supports quote-then-swap,…
 - [Jupiter Tokens API](https://apis.io/apis/jupiter-ag/tokens-api/) — Search Solana tokens by mint, symbol, or name; fetch metadata, verification status, tags, and trading metrics. Backs Jupiter's verified token list.
@@ -84,7 +84,37 @@ Everything profiled for Jupiter is published on APIs.io rather than in this repo
 - [Jupiter Prediction API](https://apis.io/apis/jupiter-ag/prediction-api/) — Binary prediction-market API for browsing markets, fetching prices and positions, and constructing trade transactions.
 - [Jupiter Lite API](https://apis.io/apis/jupiter-ag/lite-api/) — Public, no-key, rate-limited mirror of the Jupiter API surface intended for experimentation, demos, and low-volume integrations.
 - [Jupiter Terminal](https://apis.io/apis/jupiter-ag/terminal/) — Open-source embeddable swap widget that drops a fully-featured Jupiter swap experience into any web app with a few lines of code.
-- [Jupiter Swap API](https://apis.io/apis/jupiter-ag/jupiter-ag-swap-api/) — Quote and build Solana DEX-aggregator swap transactions.
+- [Jupiter Events API](https://apis.io/apis/jupiter-ag/jupiter-ag-events-api/) — The Events API from Jupiter — 6 operation(s) for events.
+- [Jupiter Forecast API](https://apis.io/apis/jupiter-ag/jupiter-ag-forecast-api/) — The Forecast API from Jupiter — 1 operation(s) for forecast.
+- [Jupiter History API](https://apis.io/apis/jupiter-ag/jupiter-ag-history-api/) — The History API from Jupiter — 1 operation(s) for history.
+- [Jupiter Leaderboards API](https://apis.io/apis/jupiter-ag/jupiter-ag-leaderboards-api/) — The Leaderboards API from Jupiter — 1 operation(s) for leaderboards.
+- [Jupiter Markets API](https://apis.io/apis/jupiter-ag/jupiter-ag-markets-api/) — The Markets API from Jupiter — 3 operation(s) for markets.
+- [Jupiter Orderbook API](https://apis.io/apis/jupiter-ag/jupiter-ag-orderbook-api/) — The Orderbook API from Jupiter — 1 operation(s) for orderbook.
+- [Jupiter Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-orders-api/) — The Orders API from Jupiter — 4 operation(s) for orders.
+- [Jupiter Positions API](https://apis.io/apis/jupiter-ag/jupiter-ag-positions-api/) — The Positions API from Jupiter — 3 operation(s) for positions.
+- [Jupiter Profile API](https://apis.io/apis/jupiter-ag/jupiter-ag-profile-api/) — The Profile API from Jupiter — 2 operation(s) for profile.
+- [Jupiter Trades API](https://apis.io/apis/jupiter-ag/jupiter-ag-trades-api/) — The Trades API from Jupiter — 1 operation(s) for trades.
+- [Jupiter Trading API](https://apis.io/apis/jupiter-ag/jupiter-ag-trading-api/) — The Trading API from Jupiter — 1 operation(s) for trading.
+- [Jupiter Vault API](https://apis.io/apis/jupiter-ag/jupiter-ag-vault-api/) — The Vault API from Jupiter — 1 operation(s) for vault.
+- [Jupiter Balances API](https://apis.io/apis/jupiter-ag/jupiter-ag-balances-api/) — The Balances API from Jupiter, for balances.
+- [Jupiter Borrow API](https://apis.io/apis/jupiter-ag/jupiter-ag-borrow-api/) — Vault discovery, position lookup, and operate transaction building
+- [Jupiter Cancel Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-cancelorder-api/) — The CancelOrder API from Jupiter, for cancelorder.
+- [Jupiter Cancel Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-cancelorders-api/) — The CancelOrders API from Jupiter, for cancelorders.
+- [Jupiter Create Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-createorder-api/) — The CreateOrder API from Jupiter, for createorder.
+- [Jupiter Dbc API](https://apis.io/apis/jupiter-ag/jupiter-ag-dbc-api/) — The Dbc API from Jupiter, for dbc.
+- [Jupiter Dbc Pool API](https://apis.io/apis/jupiter-ag/jupiter-ag-dbc-pool-api/) — The Dbc Pool API from Jupiter, for dbc pool.
+- [Jupiter Earn API](https://apis.io/apis/jupiter-ag/jupiter-ag-earn-api/) — The Earn API from Jupiter, for earn.
+- [Jupiter Execute API](https://apis.io/apis/jupiter-ag/jupiter-ag-execute-api/) — The Execute API from Jupiter, for execute.
+- [Jupiter Get Recurring Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-getrecurringorders-api/) — The GetRecurringOrders API from Jupiter, for getrecurringorders.
+- [Jupiter Get Trigger Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-gettriggerorders-api/) — The GetTriggerOrders API from Jupiter, for gettriggerorders.
+- [Jupiter Global Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-global-order-api/) — The Global Order API from Jupiter, for global order.
+- [Jupiter Holdings API](https://apis.io/apis/jupiter-ag/jupiter-ag-holdings-api/) — The Holdings API from Jupiter, for holdings.
+- [Jupiter Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-order-api/) — The Order API from Jupiter, for order.
+- [Jupiter Price Deposit API](https://apis.io/apis/jupiter-ag/jupiter-ag-pricedeposit-api/) — The PriceDeposit API from Jupiter, for pricedeposit.
+- [Jupiter Price Withdraw API](https://apis.io/apis/jupiter-ag/jupiter-ag-pricewithdraw-api/) — The PriceWithdraw API from Jupiter, for pricewithdraw.
+- [Jupiter Search API](https://apis.io/apis/jupiter-ag/jupiter-ag-search-api/) — The Search API from Jupiter, for search.
+- [Jupiter Shield API](https://apis.io/apis/jupiter-ag/jupiter-ag-shield-api/) — The Shield API from Jupiter, for shield.
+- [Jupiter Swap API](https://apis.io/apis/jupiter-ag/jupiter-ag-swap-api/) — The Swap API from Jupiter, for swap.
 
 ### Published properties
 
@@ -94,7 +124,34 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Jupiter Ag Agentic Access](https://apis.io/agentic-access/jupiter-ag/jupiter-ag-agentic-access/)
+- [Jupiter Agentic Access](https://apis.io/agentic-access/jupiter-ag/jupiter-ag-agentic-access/)
+
+#### JSON Schema (16)
+
+The data models the API reads and writes.
+
+- [ClaimPositionRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-claim-position-request/)
+- [ClaimPositionResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-claim-position-response/)
+- [CloseAllPositionsRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-close-all-positions-request/)
+- [ClosePositionRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-close-position-request/)
+- [CreateOrderRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-order-request/)
+- [CreateOrderResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-order-response/)
+- [Event](https://apis.io/schemas/jupiter-ag/jupiter-ag-event/)
+- [ExecuteRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-execute-request/)
+- [ExecuteResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-execute-response/)
+- [GameScore](https://apis.io/schemas/jupiter-ag/jupiter-ag-game-score/)
+- [HistoryEvent](https://apis.io/schemas/jupiter-ag/jupiter-ag-history-event/)
+- [Market](https://apis.io/schemas/jupiter-ag/jupiter-ag-market/)
+- [Order](https://apis.io/schemas/jupiter-ag/jupiter-ag-order/)
+- [Pagination](https://apis.io/schemas/jupiter-ag/jupiter-ag-pagination/)
+- [Position](https://apis.io/schemas/jupiter-ag/jupiter-ag-position/)
+- [TradingStatusResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-trading-status-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Jupiter Ag Context](https://apis.io/jsonld/jupiter-ag/jupiter-ag-context/)
 
 #### Collections (2)
 
@@ -103,30 +160,59 @@ Postman and Open Collection request collections.
 - [Jupiter Swap API](https://apis.io/collections/jupiter-ag/open-jupiter-ag/)
 - [Jupiter Swap API](https://apis.io/collections/jupiter-ag/open-jupiter-ag-swap-api/)
 
+#### Overlays (18)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Jupiter Events Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-events-api-certification-overlay/)
+- [Jupiter Events Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-events-api-phrasing-overlay/)
+- [Jupiter Forecast Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-forecast-api-phrasing-overlay/)
+- [Jupiter History Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-history-api-phrasing-overlay/)
+- [Jupiter Leaderboards Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-leaderboards-api-certification-overlay/)
+- [Jupiter Leaderboards Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-leaderboards-api-phrasing-overlay/)
+- [Jupiter Markets Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-markets-api-phrasing-overlay/)
+- [Jupiter Orderbook Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-orderbook-api-certification-overlay/)
+- [Jupiter Orderbook Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-orderbook-api-phrasing-overlay/)
+- [Jupiter Orders Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-orders-api-phrasing-overlay/)
+- [Jupiter Positions Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-positions-api-phrasing-overlay/)
+- [Jupiter Profile Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-profile-api-phrasing-overlay/)
+- [Jupiter Trades Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-trades-api-certification-overlay/)
+- [Jupiter Trades Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-trades-api-phrasing-overlay/)
+- [Jupiter Trading Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-trading-api-certification-overlay/)
+- [Jupiter Trading Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-trading-api-phrasing-overlay/)
+- [Jupiter Vault Api Certification Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-vault-api-certification-overlay/)
+- [Jupiter Vault Api Phrasing Overlay](https://apis.io/overlays/jupiter-ag/jupiter-ag-vault-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Jupiter API Rules](https://apis.io/rules/jupiter-ag/jupiter-ag-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Jupiter Ag Authentication](https://apis.io/security/jupiter-ag/jupiter-ag-authentication/)
-- [Jupiter Ag Domain Security](https://apis.io/security/jupiter-ag/jupiter-ag-domain-security/)
+- [Jupiter Authentication](https://apis.io/security/jupiter-ag/jupiter-ag-authentication/)
+- [Jupiter Domain Security](https://apis.io/security/jupiter-ag/jupiter-ag-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Jupiter Ag Plans Pricing](https://apis.io/plans/jupiter-ag/jupiter-ag-plans-pricing/)
+- [Jupiter Plans Pricing](https://apis.io/plans/jupiter-ag/jupiter-ag-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Jupiter Ag Rate Limits](https://apis.io/rate-limits/jupiter-ag/jupiter-ag-rate-limits/)
+- [Jupiter Rate Limits](https://apis.io/rate-limits/jupiter-ag/jupiter-ag-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Jupiter Ag Finops](https://apis.io/finops/jupiter-ag/jupiter-ag-finops/)
+- [Jupiter Finops](https://apis.io/finops/jupiter-ag/jupiter-ag-finops/)
 
 ## Where to find this API
 
@@ -134,22 +220,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://jup.ag)
 - [Documentation](https://dev.jup.ag/docs)
-- [Blog](https://www.jup.ag/blog)
+- [Getting started](https://developers.jup.ag/docs/get-started/environment-setup)
+- [API reference](https://developers.jup.ag/docs/llms.txt)
+- [Pricing](https://developers.jup.ag/pricing)
+- [Support](https://support.jup.ag/)
+- [Security](https://jup.ag/wallet/security)
+- [Terms of service](https://jup.ag/mobile/terms)
+- [Privacy policy](https://docs.jup.ag/user-docs/legal/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 25.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 56.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 26.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +251,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -172,8 +264,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/jupiter-ag/](https://apis.io/providers/jupiter-ag/).
 
