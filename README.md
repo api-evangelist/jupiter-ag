@@ -91,30 +91,30 @@ Everything profiled for Jupiter is published on APIs.io rather than in this repo
 - [Jupiter Markets API](https://apis.io/apis/jupiter-ag/jupiter-ag-markets-api/) — The Markets API from Jupiter — 3 operation(s) for markets.
 - [Jupiter Orderbook API](https://apis.io/apis/jupiter-ag/jupiter-ag-orderbook-api/) — The Orderbook API from Jupiter — 1 operation(s) for orderbook.
 - [Jupiter Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-orders-api/) — The Orders API from Jupiter — 4 operation(s) for orders.
-- [Jupiter Positions API](https://apis.io/apis/jupiter-ag/jupiter-ag-positions-api/) — The Positions API from Jupiter — 3 operation(s) for positions.
 - [Jupiter Profile API](https://apis.io/apis/jupiter-ag/jupiter-ag-profile-api/) — The Profile API from Jupiter — 2 operation(s) for profile.
 - [Jupiter Trades API](https://apis.io/apis/jupiter-ag/jupiter-ag-trades-api/) — The Trades API from Jupiter — 1 operation(s) for trades.
 - [Jupiter Trading API](https://apis.io/apis/jupiter-ag/jupiter-ag-trading-api/) — The Trading API from Jupiter — 1 operation(s) for trading.
 - [Jupiter Vault API](https://apis.io/apis/jupiter-ag/jupiter-ag-vault-api/) — The Vault API from Jupiter — 1 operation(s) for vault.
 - [Jupiter Balances API](https://apis.io/apis/jupiter-ag/jupiter-ag-balances-api/) — The Balances API from Jupiter, for balances.
 - [Jupiter Borrow API](https://apis.io/apis/jupiter-ag/jupiter-ag-borrow-api/) — Vault discovery, position lookup, and operate transaction building
-- [Jupiter Cancel Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-cancelorder-api/) — The CancelOrder API from Jupiter, for cancelorder.
 - [Jupiter Cancel Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-cancelorders-api/) — The CancelOrders API from Jupiter, for cancelorders.
-- [Jupiter Create Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-createorder-api/) — The CreateOrder API from Jupiter, for createorder.
 - [Jupiter Dbc API](https://apis.io/apis/jupiter-ag/jupiter-ag-dbc-api/) — The Dbc API from Jupiter, for dbc.
 - [Jupiter Dbc Pool API](https://apis.io/apis/jupiter-ag/jupiter-ag-dbc-pool-api/) — The Dbc Pool API from Jupiter, for dbc pool.
 - [Jupiter Earn API](https://apis.io/apis/jupiter-ag/jupiter-ag-earn-api/) — The Earn API from Jupiter, for earn.
-- [Jupiter Execute API](https://apis.io/apis/jupiter-ag/jupiter-ag-execute-api/) — The Execute API from Jupiter, for execute.
 - [Jupiter Get Recurring Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-getrecurringorders-api/) — The GetRecurringOrders API from Jupiter, for getrecurringorders.
 - [Jupiter Get Trigger Orders API](https://apis.io/apis/jupiter-ag/jupiter-ag-gettriggerorders-api/) — The GetTriggerOrders API from Jupiter, for gettriggerorders.
 - [Jupiter Global Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-global-order-api/) — The Global Order API from Jupiter, for global order.
 - [Jupiter Holdings API](https://apis.io/apis/jupiter-ag/jupiter-ag-holdings-api/) — The Holdings API from Jupiter, for holdings.
-- [Jupiter Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-order-api/) — The Order API from Jupiter, for order.
 - [Jupiter Price Deposit API](https://apis.io/apis/jupiter-ag/jupiter-ag-pricedeposit-api/) — The PriceDeposit API from Jupiter, for pricedeposit.
 - [Jupiter Price Withdraw API](https://apis.io/apis/jupiter-ag/jupiter-ag-pricewithdraw-api/) — The PriceWithdraw API from Jupiter, for pricewithdraw.
 - [Jupiter Search API](https://apis.io/apis/jupiter-ag/jupiter-ag-search-api/) — The Search API from Jupiter, for search.
 - [Jupiter Shield API](https://apis.io/apis/jupiter-ag/jupiter-ag-shield-api/) — The Shield API from Jupiter, for shield.
 - [Jupiter Swap API](https://apis.io/apis/jupiter-ag/jupiter-ag-swap-api/) — The Swap API from Jupiter, for swap.
+- [Jupiter Cancel Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-cancelorder-api/) — The CancelOrder API from Jupiter, for cancelorder.
+- [Jupiter Create Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-createorder-api/) — The CreateOrder API from Jupiter, for createorder.
+- [Jupiter Execute API](https://apis.io/apis/jupiter-ag/jupiter-ag-execute-api/) — The Execute API from Jupiter, for execute.
+- [Jupiter Order API](https://apis.io/apis/jupiter-ag/jupiter-ag-order-api/) — The Order API from Jupiter, for order.
+- [Jupiter Positions API](https://apis.io/apis/jupiter-ag/jupiter-ag-positions-api/) — The Positions API from Jupiter, for positions.
 
 ### Published properties
 
@@ -126,26 +126,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Jupiter Agentic Access](https://apis.io/agentic-access/jupiter-ag/jupiter-ag-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (44)
 
 The data models the API reads and writes.
 
+- [BorrowPosition](https://apis.io/schemas/jupiter-ag/jupiter-ag-borrow-position/)
+- [BorrowVault](https://apis.io/schemas/jupiter-ag/jupiter-ag-borrow-vault/)
 - [ClaimPositionRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-claim-position-request/)
 - [ClaimPositionResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-claim-position-response/)
 - [CloseAllPositionsRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-close-all-positions-request/)
 - [ClosePositionRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-close-position-request/)
+- [CloseRecurring](https://apis.io/schemas/jupiter-ag/jupiter-ag-close-recurring/)
+- [CreateClaimFeeDBCTransactionRequestBody](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-claim-fee-dbctransaction-request-body/)
+- [CreateDBCTransactionRequestBody](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-dbctransaction-request-body/)
+- [CreateDBCTransactionResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-dbctransaction-response/)
 - [CreateOrderRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-order-request/)
 - [CreateOrderResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-order-response/)
+- [CreateRecurring](https://apis.io/schemas/jupiter-ag/jupiter-ag-create-recurring/)
+- [DepositPriceRecurring](https://apis.io/schemas/jupiter-ag/jupiter-ag-deposit-price-recurring/)
+- [EarnAmountRequestBody](https://apis.io/schemas/jupiter-ag/jupiter-ag-earn-amount-request-body/)
+- [EarnSharesRequestBody](https://apis.io/schemas/jupiter-ag/jupiter-ag-earn-shares-request-body/)
 - [Event](https://apis.io/schemas/jupiter-ag/jupiter-ag-event/)
 - [ExecuteRequest](https://apis.io/schemas/jupiter-ag/jupiter-ag-execute-request/)
 - [ExecuteResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-execute-response/)
 - [GameScore](https://apis.io/schemas/jupiter-ag/jupiter-ag-game-score/)
+- [GetRecurringOrderResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-get-recurring-order-response/)
 - [HistoryEvent](https://apis.io/schemas/jupiter-ag/jupiter-ag-history-event/)
+- [HoldingsResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-holdings-response/)
+- [InstructionResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-instruction-response/)
 - [Market](https://apis.io/schemas/jupiter-ag/jupiter-ag-market/)
-- [Order](https://apis.io/schemas/jupiter-ag/jupiter-ag-order/)
-- [Pagination](https://apis.io/schemas/jupiter-ag/jupiter-ag-pagination/)
-- [Position](https://apis.io/schemas/jupiter-ag/jupiter-ag-position/)
-- [TradingStatusResponse](https://apis.io/schemas/jupiter-ag/jupiter-ag-trading-status-response/)
+- …and 19 more published on APIs.io
 
 #### JSON-LD (1)
 
